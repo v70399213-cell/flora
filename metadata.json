@@ -1,0 +1,6 @@
+{
+  "name": "flora",
+  "description": "Identify any plant species and diagnose leaf diseases from photos with AI-powered botanical guidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
